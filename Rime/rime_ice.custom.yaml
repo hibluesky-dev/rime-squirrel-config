@@ -1,0 +1,34 @@
+patch:
+  # 仅雾凇全拼有候选时用分号、单引号选词。Ctrl + 单引号保留手动分词。
+  "key_binder/bindings/+":
+    - { when: has_menu, accept: semicolon, send: 2 }
+    - { when: has_menu, accept: apostrophe, send: 3 }
+    - { when: composing, accept: Control+apostrophe, send: apostrophe }
+    # 有候选时，逗号翻到上一页，句号翻到下一页。
+    - { when: has_menu, accept: comma, send: Page_Up }
+    - { when: has_menu, accept: period, send: Page_Down }
+
+  # 全拼手误：只给指定错拼降权补候选，保留原有拼写和中英文混输。
+  "speller/algebra/+":
+    # 字母颠倒：xain → xian、xiagn → xiang。避开 main、pain、maintain 等。
+    - derive/^([jqx])ian$/$1ain/fuzz
+    - derive/^([jqlnx])iang$/$1iagn/fuzz
+    # h 与后一个字母颠倒：zahng → zhang、sehn → shen、zohng → zhong。
+    - derive/^([zcs])han(g?)$/$1ahn$2/fuzz
+    - derive/^([zcs])hen(g?)$/$1ehn$2/fuzz
+    - derive/^([zc])hong$/$1ohng/fuzz
+    # iong 漏打 n：xiog → xiong。
+    - derive/^([jqx])iong$/$1iog/fuzz
+
+  # 开发词库：中文参与拼音组句，英文和混合词只匹配完整编码。
+  "translator/packs/+":
+    - dev_zh
+  "engine/translators/+":
+    - table_translator@dev_terms
+  dev_terms:
+    dictionary: ""
+    user_dict: dev_terms
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+    initial_quality: 1.25

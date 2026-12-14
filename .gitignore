@@ -1,0 +1,10 @@
+.DS_Store
+._*
+Rime/build/
+Rime/sync/
+Rime/trash/
+Rime/installation.yaml
+Rime/user.yaml
+Rime/*.userdb*
+Rime/*.log
+Rime/*.bak

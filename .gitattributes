@@ -1,0 +1,5 @@
+# Preserve the exact bytes recorded in SHA256SUMS across platforms.
+Rime/** -text
+Docs/** -text
+/换机恢复说明.md -text
+/backups/*.zip binary

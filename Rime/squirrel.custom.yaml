@@ -1,0 +1,95 @@
+patch:
+  "style/candidate_list_layout": linear
+  # 横排时用窄空格分隔序号、候选词和注释
+  "style/candidate_format": "[label].\u2009[candidate]\u2009[comment]"
+
+  # 终端和 SSH 客户端默认英文
+  "app_options/com.apple.Terminal/ascii_mode": true  # 终端
+  "app_options/com.googlecode.iterm2/ascii_mode": true  # iTerm2
+  "app_options/st/ascii_mode": true  # FinalShell
+  "app_options/com.termius-dmg.mac/ascii_mode": true  # Termius
+
+  # 开发工具默认英文
+  "app_options/com.jetbrains.intellij/ascii_mode": true  # IntelliJ IDEA
+  "app_options/com.jetbrains.goland/ascii_mode": true  # GoLand
+  "app_options/com.google.android.studio/ascii_mode": true  # Android Studio
+  "app_options/com.microsoft.VSCode/ascii_mode": true  # Visual Studio Code
+  "app_options/com.sublimetext.4/ascii_mode": true  # Sublime Text
+  "app_options/com.apple.ScriptEditor2/ascii_mode": true  # 脚本编辑器
+  "app_options/com.navicat.NavicatForMySQL/ascii_mode": true  # Navicat for MySQL
+  "app_options/me.qii404.another-redis-desktop-manager/ascii_mode": true  # Another Redis Desktop Manager
+  "app_options/com.postmanlabs.mac/ascii_mode": true  # Postman
+  "app_options/com.gitswift.SwiftServer/ascii_mode": true  # SwiftServer
+  "app_options/com.stablyai.orca/ascii_mode": true  # Orca
+
+  # 聊天和 AI 对话默认中文
+  "app_options/com.yximmac.ant/ascii_mode": false  # Ant Messenger
+  "app_options/com.tdesktop.Telegram/ascii_mode": false  # Telegram
+  "app_options/com.apple.MobileSMS/ascii_mode": false  # 信息
+  "app_options/com.openai.codex/ascii_mode": false  # ChatGPT / Codex
+  "app_options/com.anthropic.claudefordesktop/ascii_mode": false  # Claude
+  "app_options/com.tencent.xinWeChat/ascii_mode": false  # 微信
+
+  # Tokyo Night · 随 macOS 外观切换，颜色按鼠须管的 BGR 顺序填写
+  "style/color_scheme": tokyo_night_day
+  "style/color_scheme_dark": tokyo_night
+
+  "preset_color_schemes/tokyo_night_day":
+    name: "Tokyo Night Day"
+    color_space: srgb
+    font_face: ""
+    font_point: 16
+    label_font_face: "Helvetica"
+    label_font_point: 12
+    comment_font_face: "Helvetica"
+    comment_font_point: 13
+    border_height: 0
+    border_width: 0
+    corner_radius: 8
+    hilited_corner_radius: 5
+    spacing: 8
+    back_color: 0xE7E2E1
+    text_color: 0x523724
+    hilited_text_color: 0x523724
+    candidate_text_color: 0x523724
+    label_color: 0x735548
+    comment_text_color: 0x735548
+    hilited_candidate_back_color: 0xB85B31
+    hilited_candidate_text_color: 0xFFFFFF
+    hilited_candidate_label_color: 0xFFFFFF
+    hilited_comment_text_color: 0xFFFFFF
+    hilited_back_color: 0xE7E2E1
+
+  "preset_color_schemes/tokyo_night":
+    name: "Tokyo Night"
+    color_space: srgb
+    font_face: ""
+    font_point: 16
+    label_font_face: "Helvetica"
+    label_font_point: 12
+    comment_font_face: "Helvetica"
+    comment_font_point: 13
+    border_height: 0
+    border_width: 0
+    corner_radius: 8
+    hilited_corner_radius: 5
+    spacing: 8
+    line_spacing: 5
+    inline_preedit: true
+    inline_candidate: false
+    shadow_size: 0
+    base_offset: 0
+    alpha: 1
+    mutual_exclusive: false
+    translucency: false
+    surrounding_extra_expansion: 0
+    back_color: 0x261B1A
+    text_color: 0xF5CAC0
+    hilited_text_color: 0xF5CAC0
+    candidate_text_color: 0xF5CAC0
+    label_color: 0xCFA79A
+    comment_text_color: 0xCFA79A
+    hilited_candidate_back_color: 0xF7A27A
+    hilited_candidate_text_color: 0x291711
+    hilited_candidate_label_color: 0x291711
+    hilited_comment_text_color: 0x291711

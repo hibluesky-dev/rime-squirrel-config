@@ -1,0 +1,9 @@
+# Rime dictionary
+# encoding: utf-8
+---
+name: dev_zh
+version: "2026-12-14"
+sort: by_weight
+import_tables:
+  - cn_dicts/dev_zh
+...

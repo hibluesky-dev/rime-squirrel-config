@@ -1,0 +1,500 @@
+# Rime dictionary
+# encoding: utf-8
+---
+name: cn_dicts/dev_zh
+version: "2026-12-14"
+sort: by_weight
+...
+
+# 直播与流媒体
+播放端	bo fang duan	100
+播放鉴权	bo fang jian quan	100
+播放域名	bo fang yu ming	100
+弹幕消息	dan mu xiao xi	100
+低延迟直播	di yan chi zhi bo	100
+断播	duan bo	100
+断流重连	duan liu chong lian	100
+断流回调	duan liu hui diao	100
+断流检测	duan liu jian ce	100
+断流时间	duan liu shi jian	100
+断流原因	duan liu yuan yin	100
+多路推流	duo lu tui liu	100
+峰值在线人数	feng zhi zai xian ren shu	100
+关播	guan bo	100
+关播回调	guan bo hui diao	100
+观众端	guan zhong duan	100
+回调参数	hui diao can shu	100
+回源策略	hui yuan ce lve	100
+回源超时	hui yuan chao shi	100
+回源地址	hui yuan di zhi	100
+回源端口	hui yuan duan kou	100
+回源鉴权	hui yuan jian quan	100
+回源节点	hui yuan jie dian	100
+回源拉流	hui yuan la liu	100
+回源请求	hui yuan qing qiu	100
+回源失败	hui yuan shi bai	100
+回源域名	hui yuan yu ming	100
+回源域名配置	hui yuan yu ming pei zhi	100
+混流	hun liu	100
+鉴权失败	jian quan shi bai	100
+开播回调	kai bo hui diao	100
+拉流	la liu	100
+拉流超时	la liu chao shi	100
+拉流地址	la liu di zhi	100
+拉流端	la liu duan	100
+拉流端口	la liu duan kou	100
+拉流服务器	la liu fu wu qi	100
+拉流鉴权	la liu jian quan	100
+拉流鉴权失败	la liu jian quan shi bai	100
+拉流链接	la liu lian jie	100
+拉流日志	la liu ri zhi	100
+拉流失败	la liu shi bai	100
+拉流域名	la liu yu ming	100
+礼物流水	li wu liu shui	100
+流标识	liu biao shi	100
+流媒体机器	liu mei ti ji qi	100
+流密钥	liu mi yao	100
+流名称	liu ming cheng	100
+录制回调	lu zhi hui diao	100
+录制任务	lu zhi ren wu	100
+录制文件	lu zhi wen jian	100
+旁路推流	pang lu tui liu	100
+旁路转推	pang lu zhuan tui	100
+签名校验	qian ming jiao yan	100
+切流	qie liu	100
+弱网重连	ruo wang chong lian	100
+弱网环境	ruo wang huan jing	100
+时间戳校验	shi jian chuo jiao yan	100
+首屏秒开	shou ping miao kai	100
+首帧耗时	shou zhen hao shi	100
+首帧时间	shou zhen shi jian	100
+首帧延迟	shou zhen yan chi	100
+首帧延时	shou zhen yan shi	100
+停流	ting liu	100
+推流超时	tui liu chao shi	100
+推流地址	tui liu di zhi	100
+推流端	tui liu duan	100
+推流端口	tui liu duan kou	100
+推流服务器	tui liu fu wu qi	100
+推流工具	tui liu gong ju	100
+推流回调	tui liu hui diao	100
+推流机器	tui liu ji qi	100
+推流鉴权	tui liu jian quan	100
+推流鉴权接口	tui liu jian quan jie kou	100
+推流鉴权失败	tui liu jian quan shi bai	100
+推流节点	tui liu jie dian	100
+推流链接	tui liu lian jie	100
+推流码	tui liu ma	100
+推流密钥	tui liu mi yao	100
+推流日志	tui liu ri zhi	100
+推流失败	tui liu shi bai	100
+推流域名	tui liu yu ming	100
+推流中断	tui liu zhong duan	100
+推流状态	tui liu zhuang tai	100
+线路切换	xian lu qie huan	100
+音视频转码	yin shi pin zhuan ma	100
+源站	yuan zhan	100
+源站地址	yuan zhan di zhi	100
+源站回源	yuan zhan hui yuan	100
+源站推流	yuan zhan tui liu	100
+直播封面	zhi bo feng mian	100
+直播服务器	zhi bo fu wu qi	100
+直播后台	zhi bo hou tai	100
+直播回调	zhi bo hui diao	100
+直播间封面	zhi bo jian feng mian	100
+直播间号	zhi bo jian hao	100
+直播间列表	zhi bo jian lie biao	100
+直播间状态	zhi bo jian zhuang tai	100
+直播拉流	zhi bo la liu	100
+直播拉流地址	zhi bo la liu di zhi	100
+直播流地址	zhi bo liu di zhi	100
+直播推流地址	zhi bo tui liu di zhi	100
+直播线路	zhi bo xian lu	100
+直播延迟	zhi bo yan chi	100
+主播端	zhu bo duan	100
+主播列表	zhu bo lie biao	100
+主播账号	zhu bo zhang hao	100
+转拉	zhuan la	100
+转码策略	zhuan ma ce lve	100
+转码分辨率	zhuan ma fen bian lv	100
+转码服务器	zhuan ma fu wu qi	100
+转码回调	zhuan ma hui diao	100
+转码机器	zhuan ma ji qi	100
+转码节点	zhuan ma jie dian	100
+转码任务队列	zhuan ma ren wu dui lie	100
+转码任务状态	zhuan ma ren wu zhuang tai	100
+自动重推	zi dong chong tui	100
+
+# 音视频与转码
+并发转码	bing fa zhuan ma	100
+播放缓冲	bo fang huan chong	100
+采样格式	cai yang ge shi	100
+动态水印	dong tai shui yin	100
+抖动缓冲	dou dong huan chong	100
+端到端延迟	duan dao duan yan chi	100
+多路转码	duo lu zhuan ma	100
+多码率	duo ma lv	100
+多清晰度	duo qing xi du	100
+非关键帧	fei guan jian zhen	100
+分辨率自适应	fen bian lv zi shi ying	100
+分片下载	fen pian xia zai	100
+关键帧间隔	guan jian zhen jian ge	100
+合并分片	he bing fen pian	100
+恒定码率	heng ding ma lv	100
+解封装	jie feng zhuang	100
+解复用器	jie fu yong qi	100
+卡顿率	ka dun lv	100
+可变码率	ke bian ma lv	100
+录制切片	lu zhi qie pian	100
+裸流	luo liu	100
+码率波动	ma lv bo dong	100
+平均码率	ping jun ma lv	100
+切片列表	qie pian lie biao	100
+切片目录	qie pian mu lu	100
+切片时长	qie pian shi chang	100
+切片文件	qie pian wen jian	100
+清晰度切换	qing xi du qie huan	100
+软编码	ruan bian ma	100
+软解码	ruan jie ma	100
+声道数	sheng dao shu	100
+时间戳重置	shi jian chuo chong zhi	100
+时间戳回退	shi jian chuo hui tui	100
+时间戳跳变	shi jian chuo tiao bian	100
+时间基	shi jian ji	100
+视频切片	shi pin qie pian	100
+实时转码	shi shi zhuan ma	100
+首帧	shou zhen	100
+水印叠加	shui yin die jia	100
+像素格式	xiang su ge shi	100
+音频重采样	yin pin chong cai yang	100
+音频码率	yin pin ma lv	100
+音视频流	yin shi pin liu	100
+硬件编码	ying jian bian ma	100
+直播切片	zhi bo qie pian	100
+转封装	zhuan feng zhuang	100
+转码参数	zhuan ma can shu	100
+转码超时	zhuan ma chao shi	100
+转码队列	zhuan ma dui lie	100
+转码服务	zhuan ma fu wu	100
+转码耗时	zhuan ma hao shi	100
+转码后	zhuan ma hou	100
+转码集群	zhuan ma ji qun	100
+转码进程	zhuan ma jin cheng	100
+转码模板	zhuan ma mu ban	100
+转码配置	zhuan ma pei zhi	100
+转码任务	zhuan ma ren wu	100
+转码日志	zhuan ma ri zhi	100
+转码失败	zhuan ma shi bai	100
+转码输出	zhuan ma shu chu	100
+转码速度	zhuan ma su du	100
+自适应码率	zi shi ying ma lv	100
+
+# 后端与接口
+并发安全	bing fa an quan	100
+参数校验	can shu jiao yan	100
+重复回调	chong fu hui diao	100
+重试机制	chong shi ji zhi	100
+登录接口	deng lu jie kou	100
+登录态	deng lu tai	100
+读取超时	du qu chao shi	100
+堆外内存	dui wai nei cun	100
+对象映射	dui xiang ying she	100
+多协程	duo xie cheng	100
+泛型擦除	fan xing ca chu	100
+防重	fang chong	100
+防重复提交	fang chong fu ti jiao	100
+方法签名	fang fa qian ming	100
+非空校验	fei kong jiao yan	100
+分页参数	fen ye can shu	100
+父工程	fu gong cheng	100
+核心线程数	he xin xian cheng shu	100
+回调地址	hui diao di zhi	100
+回调失败	hui diao shi bai	100
+回调通知	hui diao tong zhi	100
+接口版本	jie kou ban ben	100
+接口报错	jie kou bao cuo	100
+接口超时	jie kou chao shi	100
+接口返回	jie kou fan hui	100
+接口耗时	jie kou hao shi	100
+接口鉴权	jie kou jian quan	100
+接口兼容	jie kou jian rong	100
+接口联调	jie kou lian tiao	100
+接口幂等	jie kou mi deng	100
+接口签名	jie kou qian ming	100
+接口限流	jie kou xian liu	100
+接口响应	jie kou xiang ying	100
+接口异常	jie kou yi chang	100
+可重入锁	ke chong ru suo	100
+跨域配置	kua yu pei zhi	100
+连接复用	lian jie fu yong	100
+令牌过期	ling pai guo qi	100
+路径参数	lu jing can shu	100
+幂等处理	mi deng chu li	100
+配置变更	pei zhi bian geng	100
+前后端联调	qian hou duan lian tiao	100
+请求拦截	qing qiu lan jie	100
+请求签名	qing qiu qian ming	100
+请求日志	qing qiu ri zhi	100
+请求体	qing qiu ti	100
+全局异常处理	quan ju yi chang chu li	100
+权限校验	quan xian jiao yan	100
+任务超时	ren wu chao shi	100
+任务重试	ren wu chong shi	100
+任务分片	ren wu fen pian	100
+熔断降级	rong duan jiang ji	100
+数据竞争	shu ju jing zheng	100
+刷新令牌	shua xin ling pai	100
+锁超时	suo chao shi	100
+锁竞争	suo jing zheng	100
+通道阻塞	tong dao zu se	100
+网关层	wang guan ceng	100
+线程泄漏	xian cheng xie lou	100
+限流策略	xian liu ce lve	100
+限流降级	xian liu jiang ji	100
+限流阈值	xian liu yu zhi	100
+响应体	xiang ying ti	100
+协程池	xie cheng chi	100
+协程泄漏	xie cheng xie lou	100
+序列化异常	xu lie hua yi chang	100
+验签	yan qian	100
+业务异常	ye wu yi chang	100
+异步回调	yi bu hui diao	100
+异常处理器	yi chang chu li qi	100
+异常堆栈	yi chang dui zhan	100
+依赖版本	yi lai ban ben	100
+依赖冲突	yi lai chong tu	100
+指数退避	zhi shu tui bi	100
+执行日志	zhi xing ri zhi	100
+字段映射	zi duan ying she	100
+
+# 数据库与缓存
+表字段	biao zi duan	100
+长事务	chang shi wu	100
+垂直拆分	chui zhi chai fen	100
+从库	cong ku	100
+大键	da jian	100
+分片策略	fen pian ce lve	100
+分片键	fen pian jian	100
+分页性能	fen ye xing neng	100
+过期策略	guo qi ce lve	100
+缓存过期	huan cun guo qi	100
+缓存击穿	huan cun ji chuan	100
+缓存键	huan cun jian	100
+缓存命中	huan cun ming zhong	100
+缓存命中率	huan cun ming zhong lv	100
+缓存同步	huan cun tong bu	100
+缓存预热	huan cun yu re	100
+缓存值	huan cun zhi	100
+回表	hui biao	100
+回滚脚本	hui gun jiao ben	100
+建表脚本	jian biao jiao ben	100
+建表语句	jian biao yu ju	100
+联表查询	lian biao cha xun	100
+逻辑删除	luo ji shan chu	100
+落库	luo ku	100
+批量入库	pi liang ru ku	100
+批量写入	pi liang xie ru	100
+全量同步	quan liang tong bu	100
+热点键	re dian jian	100
+软删除	ruan shan chu	100
+扫表	sao biao	100
+深分页	shen fen ye	100
+事务失效	shi wu shi xiao	100
+数据回滚	shu ju hui gun	100
+数据回填	shu ju hui tian	100
+数据落库	shu ju luo ku	100
+刷新缓存	shua xin huan cun	100
+顺序消息	shun xu xiao xi	100
+锁等待	suo deng dai	100
+索引重建	suo yin chong jian	100
+索引命中	suo yin ming zhong	100
+索引失效	suo yin shi xiao	100
+索引下推	suo yin xia tui	100
+外测库	wai ce ku	100
+唯一键	wei yi jian	100
+唯一约束	wei yi yue shu	100
+物理删除	wu li shan chu	100
+线上库	xian shang ku	100
+消费延迟	xiao fei yan chi	100
+消息重试	xiao xi chong shi	100
+消息丢失	xiao xi diu shi	100
+消息堆积	xiao xi dui ji	100
+消息积压	xiao xi ji ya	100
+消息投递	xiao xi tou di	100
+写入失败	xie ru shi bai	100
+延迟队列	yan chi dui lie	100
+延迟双删	yan chi shuang shan	100
+游标分页	you biao fen ye	100
+只读查询	zhi du cha xun	100
+只读库	zhi du ku	100
+只读连接	zhi du lian jie	100
+只读事务	zhi du shi wu	100
+执行耗时	zhi xing hao shi	100
+主从延迟	zhu cong yan chi	100
+主键冲突	zhu jian chong tu	100
+自增主键	zi zeng zhu jian	100
+最左前缀	zui zuo qian zhui	100
+
+# 内容采集与业务
+菜单权限	cai dan quan xian	100
+采集地址	cai ji di zhi	100
+采集日志	cai ji ri zhi	100
+采集失败	cai ji shi bai	100
+采集源	cai ji yuan	100
+代理池	dai li chi	100
+代理地址	dai li di zhi	100
+代理失效	dai li shi xiao	100
+订单流水	ding dan liu shui	100
+短剧列表	duan ju lie biao	100
+短剧详情	duan ju xiang qing	100
+翻页逻辑	fan ye luo ji	100
+分片上传	fen pian shang chuan	100
+分页抓取	fen ye zhua qu	100
+封面地址	feng mian di zhi	100
+付费剧集	fu fei ju ji	100
+付费章节	fu fei zhang jie	100
+会员到期时间	hui yuan dao qi shi jian	100
+解析地址	jie xi di zhi	100
+解析规则	jie xi gui ze	100
+解析结果	jie xi jie guo	100
+剧集编号	ju ji bian hao	100
+剧集列表	ju ji lie biao	100
+剧集详情	ju ji xiang qing	100
+链接过期	lian jie guo qi	100
+浏览器驱动	liu lan qi qu dong	100
+免费集数	mian fei ji shu	100
+爬虫任务	pa chong ren wu	100
+签名地址	qian ming di zhi	100
+请求间隔	qing qiu jian ge	100
+请求频率	qing qiu pin lv	100
+渠道号	qu dao hao	100
+渠道配置	qu dao pei zhi	100
+渠道统计	qu dao tong ji	100
+全量采集	quan liang cai ji	100
+失败重试	shi bai chong shi	100
+收藏记录	shou cang ji lu	100
+数据补全	shu ju bu quan	100
+数据去重	shu ju qu chong	100
+书源	shu yuan	100
+无头浏览器	wu tou liu lan qi	100
+线路配置	xian lu pei zhi	100
+小说章节	xiao shuo zhang jie	100
+页面源码	ye mian yuan ma	100
+业务后台	ye wu hou tai	100
+原始链接	yuan shi lian jie	100
+增量采集	zeng liang cai ji	100
+章节更新	zhang jie geng xin	100
+抓取间隔	zhua qu jian ge	100
+抓取任务	zhua qu ren wu	100
+抓取失败	zhua qu shi bai	100
+抓取时间	zhua qu shi jian	100
+资源路径	zi yuan lu jing	100
+
+# 构建发布与排障
+白名单配置	bai ming dan pei zhi	100
+版本回滚	ban ben hui gun	100
+本地编译	ben di bian yi	100
+本地分支	ben di fen zhi	100
+必现	bi xian	100
+编译失败	bian yi shi bai	100
+编译通过	bian yi tong guo	100
+并发压测	bing fa ya ce	100
+部署脚本	bu shu jiao ben	100
+部署目录	bu shu mu lu	100
+部署失败	bu shu shi bai	100
+测试分支	ce shi fen zhi	100
+磁盘写满	ci pan xie man	100
+打包脚本	da bao jiao ben	100
+代理配置	dai li pei zhi	100
+代码合并	dai ma he bing	100
+代码回滚	dai ma hui gun	100
+登录钥匙串	deng lu yao shi chuan	100
+调用链路	diao yong lian lu	100
+发版时间	fa ban shi jian	100
+分流规则	fen liu gui ze	100
+服务重启	fu wu chong qi	100
+复现步骤	fu xian bu zhou	100
+告警规则	gao jing gui ze	100
+告警阈值	gao jing yu zhi	100
+功能分支	gong neng fen zhi	100
+公网地址	gong wang di zhi	100
+构建参数	gou jian can shu	100
+构建产物	gou jian chan wu	100
+构建成功	gou jian cheng gong	100
+构建号	gou jian hao	100
+构建任务	gou jian ren wu	100
+构建日志	gou jian ri zhi	100
+构建失败	gou jian shi bai	100
+挂载目录	gua zai mu lu	100
+合并冲突	he bing chong tu	100
+合并分支	he bing fen zhi	100
+后台日志	hou tai ri zhi	100
+回滚版本	hui gun ban ben	100
+回滚方案	hui gun fang an	100
+集群节点	ji qun jie dian	100
+监控面板	jian kong mian ban	100
+兼容处理	jian rong chu li	100
+进程监控	jin cheng jian kong	100
+开发分支	kai fa fen zhi	100
+拉取代码	la qu dai ma	100
+拉取镜像	la qu jing xiang	100
+蓝绿部署	lan lv bu shu	100
+离线编译	li xian bian yi	100
+离线构建	li xian gou jian	100
+连接重置	lian jie chong zhi	100
+链路日志	lian lu ri zhi	100
+链路追踪标识	lian lu zhui zong biao shi	100
+临时方案	lin shi fang an	100
+内网地址	nei wang di zhi	100
+偶现	ou xian	100
+平滑重启	ping hua chong qi	100
+启动日志	qi dong ri zhi	100
+权重配置	quan zhong pei zhi	100
+日志检索	ri zhi jian suo	100
+日志轮转	ri zhi lun zhuan	100
+日志目录	ri zhi mu lu	100
+日志平台	ri zhi ping tai	100
+日志切割	ri zhi qie ge	100
+容器日志	rong qi ri zhi	100
+推送代码	tui song dai ma	100
+外测包	wai ce bao	100
+外测环境	wai ce huan jing	100
+网络超时	wang luo chao shi	100
+网络抖动	wang luo dou dong	100
+问题复现	wen ti fu xian	100
+握手失败	wo shou shi bai	100
+线上日志	xian shang ri zhi	100
+性能排查	xing neng pai cha	100
+业务日志	ye wu ri zhi	100
+异常日志	yi chang ri zhi	100
+优雅停机	you ya ting ji	100
+预发环境	yu fa huan jing	100
+域名切换	yu ming qie huan	100
+增量包	zeng liang bao	100
+正式包	zheng shi bao	100
+证书绑定	zheng shu bang ding	100
+证书校验	zheng shu jiao yan	100
+证书续签	zheng shu xu qian	100
+资源占用	zi yuan zhan yong	100
+
+# 开发辅助
+大语言模型	da yu yan mo xing	100
+代码索引	dai ma suo yin	100
+工具调用	gong ju diao yong	100
+检索增强生成	jian suo zeng qiang sheng cheng	100
+结构化输出	jie gou hua shu chu	100
+令牌数	ling pai shu	100
+流式响应	liu shi xiang ying	100
+模型调用	mo xing diao yong	100
+模型接口	mo xing jie kou	100
+模型推理	mo xing tui li	100
+上下文长度	shang xia wen chang du	100
+上下文窗口	shang xia wen chuang kou	100
+上下文管理	shang xia wen guan li	100
+首字延迟	shou zi yan chi	100
+提示词模板	ti shi ci mu ban	100
+提示词优化	ti shi ci you hua	100
+推理耗时	tui li hao shi	100
+系统提示词	xi tong ti shi ci	100
+向量数据库	xiang liang shu ju ku	100
+语义检索	yu yi jian suo	100
